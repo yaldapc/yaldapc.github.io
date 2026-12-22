@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0909" />
+  <title>Yalda Pashmchi — Digital Artist &amp; Engineering Student</title>
+  <meta name="description" content="Personal portfolio of Yalda Pashmchi — contemporary expressionist digital artist and Engineering Science (Industrial Engineering) undergraduate at the University of Tehran." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%20%3Cdefs%3E%20%3CradialGradient%20id=%22bg%22%20cx=%2250%25%22%20cy=%2246%25%22%20r=%2258%25%22%3E%20%3Cstop%20offset=%220%25%22%20stop-color=%22#641219%22/%3E%20%3Cstop%20offset=%2262%25%22%20stop-color=%22#3d080c%22/%3E%20%3Cstop%20offset=%22100%25%22%20stop-color=%22#0b0909%22/%3E%20%3C/radialGradient%3E%20%3C/defs%3E%20%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2230%22%20fill=%22url%28#bg%29%22%20stroke=%22#d4a024%22%20stroke-width=%222.5%22/%3E%20%3Cpath%20d=%22M32%207%20C29.5%2014%2029.5%2017%2032%2019%20C34.5%2017%2034.5%2014%2032%207%20Z%22%20fill=%22#f2c14e%22/%3E%20%3Cpath%20d=%22M32%2057%20C29.5%2050%2029.5%2047%2032%2045%20C34.5%2047%2034.5%2050%2032%2057%20Z%22%20fill=%22#f2c14e%22/%3E%20%3Cpath%20d=%22M7%2032%20C14%2029.5%2017%2029.5%2019%2032%20C17%2034.5%2014%2034.5%207%2032%20Z%22%20fill=%22#f2c14e%22/%3E%20%3Cpath%20d=%22M57%2032%20C50%2029.5%2047%2029.5%2045%2032%20C47%2034.5%2050%2034.5%2057%2032%20Z%22%20fill=%22#f2c14e%22/%3E%20%3Ccircle%20cx=%2219%22%20cy=%2219%22%20r=%221.9%22%20fill=%22#d4a024%22/%3E%20%3Ccircle%20cx=%2245%22%20cy=%2219%22%20r=%221.9%22%20fill=%22#d4a024%22/%3E%20%3Ccircle%20cx=%2219%22%20cy=%2245%22%20r=%221.9%22%20fill=%22#d4a024%22/%3E%20%3Ccircle%20cx=%2245%22%20cy=%2245%22%20r=%221.9%22%20fill=%22#d4a024%22/%3E%20%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2211%22%20fill=%22none%22%20stroke=%22#f2c14e%22%20stroke-width=%222%22/%3E%20%3Cpath%20d=%22M32%2032%20C32%2030.2%2034.2%2030%2034.8%2032%20C35.5%2034.8%2032.5%2037%2029.8%2035.8%20C26.6%2034.4%2026%2029.8%2028.2%2027%20C30.8%2023.8%2036%2024%2038.4%2027.6%20C40%2030%2039.8%2033.4%2038.2%2035.8%22%20fill=%22none%22%20stroke=%22#f2c14e%22%20stroke-width=%222%22%20stroke-linecap=%22round%22/%3E%20%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0909;
+      --bg-elevated: #140f0f;
+      --surface: #1b1112;
+      --maroon: #3d080c;
+      --maroon-light: #641219;
+      --gold: #f2c14e;
+      --gold-deep: #d4a024;
+      --text: #f5f1e8;
+      --muted: #cbbcae;
+      --border: rgba(212, 160, 36, 0.24);
+      --border-strong: rgba(242, 193, 78, 0.55);
+      --tag-bg: rgba(100, 18, 25, 0.55);
+      --tag-text: #f2c14e;
+      --max-w: 840px;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 18% 0%, rgba(100, 18, 25, 0.42) 0%, transparent 45%),
+        radial-gradient(circle at 88% 12%, rgba(212, 160, 36, 0.1) 0%, transparent 38%);
+      background-repeat: no-repeat;
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--gold);
+      text-decoration: none;
+      transition: color 0.18s ease, opacity 0.18s ease;
+    }
+
+    a:hover {
+      color: #ffdb80;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 9, 9, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 600;
+      font-size: 1.08rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .nav-brand:hover {
+      color: var(--gold);
+    }
+
+    .nav-brand svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.3rem;
+      list-style: none;
+      font-size: 0.9rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    /* Main Container */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 4.5rem;
+    }
+
+    /* Hero / Header */
+    .hero {
+      display: grid;
+      grid-template-columns: 148px 1fr;
+      gap: 2.2rem;
+      align-items: center;
+      padding-bottom: 2.9rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .avatar-wrap {
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2.5px solid var(--gold-deep);
+      background: var(--maroon);
+      box-shadow:
+        0 0 0 5px rgba(100, 18, 25, 0.45),
+        0 10px 30px rgba(242, 193, 78, 0.16);
+      flex-shrink: 0;
+    }
+
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+
+    .hero-content h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 2.25rem;
+      font-weight: 600;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+      color: var(--text);
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: var(--gold);
+      font-weight: 500;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-bio {
+      color: var(--muted);
+      margin-bottom: 1.4rem;
+      max-width: 58ch;
+      font-size: 1rem;
+    }
+
+    .link-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 0.98rem;
+      border-radius: 8px;
+      font-size: 0.87rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--gold);
+      background: var(--maroon);
+      color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #0b0909;
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      background: #ffcf61;
+      border-color: #ffcf61;
+      color: #0b0909;
+    }
+
+    .btn svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
+    /* Sections */
+    section {
+      padding: 2.7rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      padding-bottom: 1rem;
+    }
+
+    .section-title {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 1.42rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin-bottom: 1.2rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 14px;
+      height: 2px;
+      background: var(--gold-deep);
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    /* Digital Artist Section */
+    .artist-panel {
+      background: linear-gradient(135deg, rgba(61, 8, 12, 0.72) 0%, rgba(20, 15, 15, 0.92) 100%);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 1.55rem 1.7rem;
+      display: flex;
+      gap: 1.35rem;
+      align-items: flex-start;
+    }
+
+    .artist-emblem {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    .artist-panel p {
+      color: var(--text);
+      font-size: 0.98rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .artist-panel p:last-child {
+      margin-bottom: 0;
+    }
+
+    .artist-style-pill {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #0b0909;
+      background: var(--gold);
+      padding: 0.2rem 0.68rem;
+      border-radius: 999px;
+      margin-bottom: 0.7rem;
+    }
+
+    /* Paintings Gallery */
+    .gallery-intro {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 1.35rem;
+      max-width: 62ch;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .gallery-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .gallery-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.38);
+    }
+
+    .gallery-frame {
+      aspect-ratio: 1 / 1;
+      background: radial-gradient(circle at 50% 42%, var(--maroon-light) 0%, var(--maroon) 52%, var(--bg-elevated) 100%);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gallery-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .gallery-card:hover .gallery-frame img {
+      transform: scale(1.03);
+    }
+
+    .gallery-placeholder {
+      width: calc(100% - 22px);
+      height: calc(100% - 22px);
+      border: 1px dashed rgba(242, 193, 78, 0.42);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      color: rgba(245, 241, 232, 0.72);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.84rem;
+    }
+
+    .gallery-placeholder svg {
+      width: 34px;
+      height: 34px;
+      opacity: 0.78;
+    }
+
+    .gallery-caption {
+      padding: 0.95rem 1.05rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .gallery-title {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.15rem;
+    }
+
+    .gallery-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Research Interests */
+    .interests-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 0.72rem 1.4rem;
+    }
+
+    .interests-list li {
+      position: relative;
+      padding-left: 1.15rem;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .interests-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62rem;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* Experience & Projects */
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.5rem;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-strong);
+      background: #211415;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.4rem 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .card-title {
+      font-size: 1.03rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .card-meta {
+      font-size: 0.84rem;
+      color: var(--gold-deep);
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    .card-org {
+      font-size: 0.9rem;
+      color: var(--gold);
+      font-weight: 500;
+      margin-bottom: 0.65rem;
+    }
+
+    .card-desc {
+      color: var(--muted);
+      font-size: 0.935rem;
+      margin-bottom: 0.95rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.42rem;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 0.22rem 0.64rem;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      border: 1px solid rgba(242, 193, 78, 0.2);
+    }
+
+    /* Contact / Footer */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .contact-item {
+      padding: 0.95rem 1.08rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      transition: border-color 0.18s ease;
+    }
+
+    .contact-item:hover {
+      border-color: var(--border-strong);
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-value {
+      font-size: 0.92rem;
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    footer {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 2.75rem;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 1.35rem;
+      }
+
+      .avatar-wrap {
+        width: 112px;
+        height: 112px;
+      }
+
+      .hero-content h1 {
+        font-size: 1.85rem;
+      }
+
+      .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      .nav-links {
+        gap: 0.95rem;
+        font-size: 0.84rem;
+      }
+
+      .artist-panel {
+        flex-direction: column;
+        gap: 0.85rem;
+        padding: 1.25rem 1.2rem;
+      }
+
+      .card {
+        padding: 1.15rem 1.2rem;
+      }
+    }
+
+    @media print {
+      nav { display: none; }
+      body { background: #fff; color: #181a1c; }
+      .card, .artist-panel, .gallery-card, .contact-item { break-inside: avoid; border-color: #ccc; background: #fff; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav aria-label="Primary Navigation">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="29" fill="#3d080c" stroke="#d4a024" stroke-width="2.5"/>
+          <path d="M32 8 C29.6 15 29.6 17.5 32 19.5 C34.4 17.5 34.4 15 32 8 Z" fill="#f2c14e"/>
+          <path d="M32 56 C29.6 49 29.6 46.5 32 44.5 C34.4 46.5 34.4 49 32 56 Z" fill="#f2c14e"/>
+          <path d="M8 32 C15 29.6 17.5 29.6 19.5 32 C17.5 34.4 15 34.4 8 32 Z" fill="#f2c14e"/>
+          <path d="M56 32 C49 29.6 46.5 29.6 44.5 32 C46.5 34.4 49 34.4 56 32 Z" fill="#f2c14e"/>
+          <circle cx="32" cy="32" r="10.5" fill="none" stroke="#f2c14e" stroke-width="2"/>
+          <path d="M32 32 C32 30.2 34.2 30 34.8 32 C35.5 34.8 32.5 37 29.8 35.8 C26.6 34.4 26 29.8 28.2 27 C30.8 23.8 36 24 38.4 27.6" fill="none" stroke="#f2c14e" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        Yalda Pashmchi
+      </a>
+      <ul class="nav-links">
+        <li><a href="#art">Art</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Links</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- HEADER -->
+    <header class="hero">
+      <!-- Upload "profile.jpg" in the same folder as index.html -->
+      <div class="avatar-wrap" aria-label="Yalda Pashmchi self-portrait artwork">
+        <img src="profile.jpg" alt="Digital self-portrait artwork by Yalda Pashmchi" />
+      </div>
+
+      <div class="hero-content">
+        <h1>Yalda Pashmchi</h1>
+        <p class="hero-subtitle">Digital Artist · Engineering Science Student at the University of Tehran</p>
+        <p class="hero-bio">
+          I'm studying Engineering Science (Industrial Engineering) at the University of Tehran—working on data systems, sustainability, and operations by day, and painting contemporary expressionist art by night.
+        </p>
+
+        <div class="link-bar">
+          <!-- Replace href="Yalda_Pashmchi_CV.pdf" with your actual CV filename placed in the same folder -->
+          <a class="btn btn-primary" href="Yalda_Pashmchi_CV.pdf" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+          <a class="btn" href="mailto:yaldapashmchi@ut.ac.ir">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            Email
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/yalda-pashmchi-958723272" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn" href="https://github.com/yaldapc" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- DIGITAL ARTIST -->
+    <section id="art">
+      <h2 class="section-title">Digital Artist</h2>
+      <div class="artist-panel">
+        <svg class="artist-emblem" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="28" fill="#3d080c" stroke="#d4a024" stroke-width="2"/>
+          <path d="M32 9 C29.6 15.5 29.6 18 32 20 C34.4 18 34.4 15.5 32 9 Z" fill="#f2c14e"/>
+          <path d="M32 55 C29.6 48.5 29.6 46 32 44 C34.4 46 34.4 48.5 32 55 Z" fill="#f2c14e"/>
+          <path d="M9 32 C15.5 29.6 18 29.6 20 32 C18 34.4 15.5 34.4 9 32 Z" fill="#f2c14e"/>
+          <path d="M55 32 C48.5 29.6 46 29.6 44 32 C46 34.4 48.5 34.4 55 32 Z" fill="#f2c14e"/>
+          <circle cx="32" cy="32" r="9.5" fill="none" stroke="#f2c14e" stroke-width="1.8"/>
+          <path d="M32 32 C32 30.4 34 30.2 34.5 32 C35.1 34.4 32.4 36.4 30 35.2 C27.2 33.9 26.8 29.8 28.8 27.4 C31.2 24.6 35.8 24.8 37.8 28" fill="none" stroke="#f2c14e" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <span class="artist-style-pill">Contemporary Expressionism</span>
+          <p>
+            I'm currently a digital artist working in <strong>contemporary expressionism</strong>. My paintings lean into bold colors, raw brushwork, and feeling over perfection—turning everyday moods, inner stories, and quiet moments into vivid digital canvases.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAINTINGS GALLERY -->
+    <section id="gallery">
+      <h2 class="section-title">Paintings Gallery</h2>
+      <p class="gallery-intro">
+        A growing corner of the site for my digital paintings—starting with the self-portrait above, with space ready for new pieces as I finish them.
+      </p>
+
+      <div class="gallery-grid">
+        <!--
+          ============================================================
+          HOW TO ADD A NEW PAINTING:
+          1. Create a folder named `paintings/` in this repository (or upload
+             your image directly into the root folder next to `index.html`).
+          2. Upload your image file (e.g. `paintings/piece-2.jpg`).
+          3. Replace one of the placeholder cards below — or copy this template
+             to add more cards:
+
+          <figure class="gallery-card">
+            <div class="gallery-frame">
+              <img src="paintings/piece-2.jpg" alt="Short description of your painting" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <h3 class="gallery-title">Artwork Title</h3>
+              <p class="gallery-meta">Digital Painting · 2026</p>
+            </figcaption>
+          </figure>
+          ============================================================
+        -->
+
+        <!-- Artwork 1 (Featured) -->
+        <figure class="gallery-card">
+          <div class="gallery-frame">
+            <img src="profile.jpg" alt="Self-portrait digital painting featuring a golden halo sun and deep maroon top with a spiral sun motif" />
+          </div>
+          <figcaption class="gallery-caption">
+            <h3 class="gallery-title">Self-Portrait in Gold &amp; Maroon</h3>
+            <p class="gallery-meta">Digital Painting · Contemporary Expressionism · 2026</p>
+          </figcaption>
+        </figure>
+
+        <!-- Placeholder Slot 2 — replace with your next painting -->
+        <figure class="gallery-card">
+          <div class="gallery-frame">
+            <div class="gallery-placeholder">
+              <svg viewBox="0 0 64 64" fill="none" stroke="#f2c14e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="8" y="10" width="48" height="44" rx="5"/>
+                <circle cx="24" cy="24" r="5"/>
+                <path d="M12 46 L26 32 L36 42 L44 34 L54 46"/>
+              </svg>
+              <span>Artwork slot ready<br /><code>paintings/piece-2.jpg</code></span>
+            </div>
+          </div>
+          <figcaption class="gallery-caption">
+            <h3 class="gallery-title">Next Canvas</h3>
+            <p class="gallery-meta">Coming soon</p>
+          </figcaption>
+        </figure>
+
+        <!-- Placeholder Slot 3 — replace with your next painting -->
+        <figure class="gallery-card">
+          <div class="gallery-frame">
+            <div class="gallery-placeholder">
+              <svg viewBox="0 0 64 64" fill="none" stroke="#f2c14e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="8" y="10" width="48" height="44" rx="5"/>
+                <circle cx="24" cy="24" r="5"/>
+                <path d="M12 46 L26 32 L36 42 L44 34 L54 46"/>
+              </svg>
+              <span>Artwork slot ready<br /><code>paintings/piece-3.jpg</code></span>
+            </div>
+          </div>
+          <figcaption class="gallery-caption">
+            <h3 class="gallery-title">Next Canvas</h3>
+            <p class="gallery-meta">Coming soon</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- RESEARCH INTERESTS -->
+    <section id="research">
+      <h2 class="section-title">Research Interests</h2>
+      <ul class="interests-list">
+        <li>Knowledge Graphs &amp; Ontology-Driven Industrial Engineering</li>
+        <li>Industrial Process Databases, Data Systems &amp; Digital Twins</li>
+        <li>Sustainability, Environmental Systems &amp; Circular Economy Modeling</li>
+        <li>Green AI &amp; Carbon-Aware Computing</li>
+        <li>System Dynamics &amp; Smart Industrial Operations</li>
+      </ul>
+    </section>
+
+    <!-- PROJECTS & EXPERIENCE -->
+    <section id="experience">
+      <h2 class="section-title">Projects &amp; Experience</h2>
+      <div class="cards">
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Project Control Assistant &amp; Former ISO/IEC 17025 Intern</h3>
+            <span class="card-meta">Jul 2026 – Present</span>
+          </div>
+          <p class="card-org">Behintab Aria (Battery Testing Laboratory) · Remote with On-site Meetings (Formerly On-site Intern)</p>
+          <p class="card-desc">
+            Began as an on-site intern supporting the implementation of ISO/IEC 17025 laboratory quality and equipment traceability standards. Transitioned into a hybrid Project Control Assistant role, designing relational databases, authoring Standard Operating Procedures (SOPs), and structuring project tracking, calibration logs, and compliance workflows.
+          </p>
+          <div class="tags">
+            <span class="tag">Relational Database Design</span>
+            <span class="tag">Project Control</span>
+            <span class="tag">SOP &amp; Process Mapping</span>
+            <span class="tag">ISO/IEC 17025</span>
+            <span class="tag">SQL / CRM</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Green AI &amp; Carbon-Aware Computing Research</h3>
+            <span class="card-meta">Ongoing</span>
+          </div>
+          <p class="card-org">Academic Research Paper</p>
+          <p class="card-desc">
+            Conducting empirical research on sustainable graph intelligence (<em>"Towards Sustainable Graph Intelligence: An Empirical Carbon- and Hardware-Aware Benchmark of GNNs in Financial Systems"</em>), evaluating energy consumption, hardware efficiency, and carbon footprints in graph-based machine learning models.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Graph Neural Networks (GNNs)</span>
+            <span class="tag">Carbon &amp; Hardware Profiling</span>
+            <span class="tag">Data Analysis</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">System Dynamics Modeling of Water Consumption &amp; Rebound Effects in Fast Fashion Denim</h3>
+            <span class="card-meta">Nov 2025 – Feb 2026</span>
+          </div>
+          <p class="card-org">University of Tehran · Supervised by Dr. Ghaderi &amp; Dr. Bahrami</p>
+          <p class="card-desc">
+            Developed a System Dynamics simulation model to analyze life-cycle water consumption, textile waste, and behavioral rebound effects in fast fashion denim production, evaluating policy interventions through multi-scenario analysis.
+          </p>
+          <div class="tags">
+            <span class="tag">Vensim</span>
+            <span class="tag">System Dynamics</span>
+            <span class="tag">Sustainability Modeling</span>
+            <span class="tag">Scenario Analysis</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Teaching Assistant</h3>
+            <span class="card-meta">Oct 2024 – Present</span>
+          </div>
+          <p class="card-org">University of Tehran · System Dynamics, Beginner Programming (BP) &amp; Operations Research</p>
+          <p class="card-desc">
+            Mentored undergraduate engineering students across System Dynamics, Beginner Programming, and Operations Research through weekly exercise sessions, modeling assignments, code debugging, and core analytical problem-solving.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+            <span class="tag">Vensim</span>
+            <span class="tag">Operations Research</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- LINKS / CONTACT -->
+    <section id="contact">
+      <h2 class="section-title">Contact &amp; Links</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a class="contact-value" href="mailto:yaldapashmchi@ut.ac.ir">yaldapashmchi@ut.ac.ir</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">LinkedIn</span>
+          <a class="contact-value" href="https://www.linkedin.com/in/yalda-pashmchi-958723272" target="_blank" rel="noopener noreferrer">linkedin.com/in/yalda-pashmchi</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <a class="contact-value" href="https://github.com/yaldapc" target="_blank" rel="noopener noreferrer">github.com/yaldapc</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Curriculum Vitae</span>
+          <a class="contact-value" href="Yalda_Pashmchi_CV.pdf" download>Download CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Yalda Pashmchi · Tehran, Iran</p>
+  </footer>
+
+</body>
+</html>
